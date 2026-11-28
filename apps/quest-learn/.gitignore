@@ -47,3 +47,7 @@ pids/
 # Content packs hold recorded hand data: built locally, never committed
 public/packs/*
 !public/packs/.gitkeep
+
+# Demo video recordings (scripts/demo/make.sh)
+scripts/demo/out/
+scripts/demo/.scene

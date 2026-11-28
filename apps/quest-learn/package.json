@@ -8,6 +8,7 @@
     "dev:runtime": "vite",
     "dev:down": "iwsdk dev down",
     "dev:status": "iwsdk dev status",
+    "demo:video": "bash scripts/demo/make.sh",
     "typecheck": "tsc --noEmit",
     "build": "vite build",
     "preview": "vite preview",

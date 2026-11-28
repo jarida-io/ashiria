@@ -46,6 +46,14 @@ Development pages, on this machine only:
 | `/dev/study/browse` | Every dictionary sign: landmarks over the video, reference, avatar, steps, recogniser results |
 | `/dev/study/results` | The model check: clips read by the web app's own pipeline, with frames and totals |
 
+## Demo video
+
+`npm run demo:video` (in `apps/quest-learn`) records a captioned 1080p walkthrough in the headset emulator:
+`scripts/demo/out/ashiria-demo.mp4`, about two minutes. The emulator's hands play back each sign's reference
+(`src/demo/drive.ts`), and the app checks them as it checks real hands; the video says so on screen. Scenes are in
+`scripts/demo/scenes.js`. `npx iwsdk browser run scripts/demo/all-signs.mjs` replays the course signs, 22 items a
+run, and reports what the lesson said to each.
+
 ## Tests
 
 ```bash
